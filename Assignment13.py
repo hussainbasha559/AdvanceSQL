@@ -8,7 +8,7 @@ import numpy as np
 conn = mysql.connector.connect(
     host="localhost",
     user="root",             
-    password="965247@basha", 
+    password="Your_password", 
     database="ecommerce"     
 )
 cursor = conn.cursor()
